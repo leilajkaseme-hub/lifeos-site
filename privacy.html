@@ -45,24 +45,33 @@
 <main>
   <p class="kicker">Légal</p>
   <h1>Politique de confidentialité</h1>
-  <p class="meta">Dernière mise à jour : 13 juillet 2026 · Éditeur : Jules Blot</p>
+  <p class="meta">Dernière mise à jour : 28 décembre 2026 · Éditeur : Jules Blot</p>
 
-  <div class="tldr"><b>En résumé :</b> LifeOS ne collecte aucune donnée. Pas de compte, pas de serveur, pas de publicité, pas de trackers. Tout ce que vous saisissez reste stocké localement sur votre iPhone, et le désinstaller efface tout.</div>
+  <div class="tldr"><b>En résumé :</b> LifeOS ne collecte aucune donnée personnelle. Pas de compte, pas de publicité, pas de trackers. Tout ce que vous saisissez reste stocké sur votre iPhone, et le désinstaller efface tout. Quelques fonctions utilisent Internet, par exemple le scan d'un produit : seul ce qu'il faut pour répondre est envoyé, comme le code-barres (section 3 bis).</div>
 
   <h2>1. Qui sommes-nous</h2>
   <p>LifeOS est une application iOS éditée par <b>Jules Blot</b> (ci-après « l'Éditeur », « nous »). Pour toute question relative à cette politique, contactez-nous via la <a href="support.html">page support</a>.</p>
 
   <h2>2. Le principe : aucune collecte</h2>
-  <p>LifeOS fonctionne entièrement <b>hors ligne et sur votre appareil</b>. Nous n'exploitons aucun serveur applicatif et n'avons techniquement <b>aucun accès</b> à vos données :</p>
+  <p>Vos données sont enregistrées <b>sur votre appareil</b>, et nous n'y avons techniquement <b>aucun accès</b> :</p>
   <ul>
     <li>Aucun compte n'est requis, ni créé.</li>
-    <li>Aucune donnée personnelle n'est collectée, transmise, vendue ou partagée avec des tiers.</li>
+    <li>Nous ne collectons, ne vendons et ne partageons aucune donnée personnelle.</li>
     <li>Aucun service de publicité, d'analytique ou de suivi (tracking) n'est intégré.</li>
     <li>Vos données sont stockées localement via SwiftData, le framework de persistance d'Apple.</li>
   </ul>
 
   <h2>3. Données traitées localement</h2>
-  <p>Selon les modules que vous utilisez, LifeOS peut stocker sur votre appareil : données de sommeil, nutrition, activité physique, humeur, finances personnelles, investissements, candidatures, apprentissage, tâches domestiques, véhicule, contacts sociaux, documents administratifs, voyages, suivi médical et de cycle. Ces données ne quittent jamais votre iPhone.</p>
+  <p>Selon les modules que vous utilisez, LifeOS peut stocker sur votre appareil : données de sommeil, nutrition, activité physique, humeur, finances personnelles, investissements, candidatures, apprentissage, tâches domestiques, véhicule, contacts sociaux, documents administratifs, voyages, suivi médical et de cycle. Ces données restent sur votre iPhone, sauf ce que vous envoyez vous-même à un service en ligne (section 3 bis).</p>
+
+  <h2>3 bis. Fonctions qui utilisent Internet</h2>
+  <p>Ces fonctions n'envoient une demande que lorsque vous les utilisez. Seule exception : l'application télécharge la liste à jour des noms de ses outils depuis un serveur de LifeOS, sans rien envoyer vous concernant.</p>
+  <ul>
+    <li><b>Scan et recherche de produits (Yuko)</b> : le code-barres ou le nom cherché est envoyé à des bases publiques (Open Food Facts et ses sites frères, barcode.tn3w.dev, bases officielles de médicaments). Pour un produit introuvable ou sans composition, <b>le code-barres seul</b> est envoyé à un serveur de LifeOS, hébergé par Cloudflare, qui cherche la composition sur le web. La fiche du produit y est gardée pour répondre plus vite aux prochaines demandes, sans lien avec vous. Ce serveur n'enregistre pas votre adresse IP : il en garde seulement une empreinte illisible, pour limiter le nombre de recherches par jour, effacée dès le jour suivant.</li>
+    <li><b>Coach en ligne (facultatif)</b> : si vous ajoutez votre propre clé, vos messages, le contexte utile à la réponse et les photos que vous lui confiez sont envoyés au fournisseur que vous avez choisi, selon ses propres conditions. Sans clé, rien n'est envoyé.</li>
+    <li><b>Cours, devises, offres d'emploi, audio de langues</b> : seul ce que vous cherchez est envoyé au service concerné.</li>
+  </ul>
+  <p>Comme pour tout site web, ces services reçoivent votre adresse IP le temps de vous répondre.</p>
 
   <h2>4. Données de santé (HealthKit)</h2>
   <p>Avec votre autorisation explicite, LifeOS lit certaines données via Apple HealthKit (pas, variabilité de la fréquence cardiaque, sommeil) afin de calculer des indicateurs comme le score de récupération. Conformément aux règles d'Apple :</p>
